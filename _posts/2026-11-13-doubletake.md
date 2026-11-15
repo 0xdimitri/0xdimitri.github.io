@@ -34,10 +34,10 @@ PORT   STATE SERVICE VERSION
 | HTTP/1.1 401 UNAUTHORIZED\x0D
 |_  Basic realm=Zentara
 ```
-If we visit the port 80, we get prompted with a login form, so to access it we'll have to get the credentials first from somewhere, and that leaves the ssh but we dont have the ssh credentials as well, nice (you chose this life bro don't blame the machine). We will look for exploits using the info we got from the nmap scan.
+If we visit the port 80, we get prompted with a login form, so to access it we'll have to get the credentials first from somewhere, and that leaves the ssh but we don't have the ssh credentials as well, nice (you chose this life bro don't blame the machine). We will look for exploits using the info we got from the nmap scan.
 
-## Vulnerabilty Assesment
-Okay so it is running OpenSSH 10.6 (protocol 2.0), now after some research I found out this specific version of OpenSSH has a [CVE-2026-123158](https://www.ox.security/blog/openssh-authentication-bypass-cve-2026-123158/){:target="_blank" rel="noopener"} aka `*sshole` (yes). It was very messy to understand yet it sounded so simple (it is very simple), thanks to **ozgun kultekin** for his amazing website [here](https://sshhole.com/){:target="_blank" rel="noopener"}, he explained it wayy easy and in the end you can perform and see too how easy it is to crack it.
+## Vulnerability Assessment
+Okay so it is running OpenSSH 10.6 (protocol 2.0), now after some research I found out this specific version of OpenSSH has a [CVE-2026-123158](https://www.ox.security/blog/openssh-authentication-bypass-cve-2026-123158/){:target="_blank" rel="noopener"} aka `*sshole` (yes). It was very messy to understand yet it sounded so simple (it is very simple), thanks to **Ozgun Kultekin** for his amazing website [here](https://sshhole.com/){:target="_blank" rel="noopener"}, he explained it wayy easy and in the end you can perform and see too how easy it is to crack it.
 
 ![](sshole.png){: .shadow w="800"}
 
@@ -61,7 +61,7 @@ Looks like we don't have the permission, no problem, then let's get the login cr
 ```
 bob:CorrectHorseBatteryStaple
 ```
-nicee, now before going to the web app, lets try getting a ssh for bob using the credentials we got. If we suceed we can pwn the user. 
+nicee, now before going to the web app, lets try getting a ssh for bob using the credentials we got. If we succeed we can pwn the user. 
 
 ![](user-flag.png){: .shadow w="800"}
 
@@ -88,7 +88,7 @@ Now what does it say:
 
 >When handling PUT /containers/{id}/archive requests with compressed archives, the daemon decompresses them using external system binaries. Due to incorrect ordering of operations, these binaries are resolved from the container's filesystem rather than the host's. A container image that includes a trojanized decompression binary can achieve code execution as the daemon process whenever a compressed archive is uploaded to that container. The executed binary runs with the daemon's full privileges, including host root UID and unrestricted capabilities.
 
-In simple words, we have a file upload feature, now that file upload feature accepts compressed archives, and the daemon decompresses them using external system binaries, well we kindof knew that from the chats. Next it says `Due to incorrect ordering of operations, these binaries are resolved from the container's filesystem rather than the host's.` now why and how is this bad? 
+In simple words, we have a file upload feature, now that file upload feature accepts compressed archives, and the daemon decompresses them using external system binaries, well we kind of knew that from the chats. Next it says `Due to incorrect ordering of operations, these binaries are resolved from the container's filesystem rather than the host's.` now why and how is this bad? 
 
 Normally, We have zero access to the host's filesystem. We cannot touch /bin/tar on the host machine. Even if we are restricted, we might have root privileges inside our own container namespace. This means we can freely modify files inside the container's local filesystem. For example, replacing /bin/tar or /bin/sh with whatever malicious code you want. If the daemon correctly used the host's filesystem, it would execute the host's legitimate, safe tar binary. Our malicious modifications inside the container would be completely ignored, and the archive would just extract normally.
 
