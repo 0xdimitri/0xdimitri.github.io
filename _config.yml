@@ -16,7 +16,7 @@ timezone: Asia/Kolkata
 
 title: 0xdimitri # the main title
 
-tagline: helloo!! welcome to my blog # it will display as the subtitle
+tagline: Helloo! Welcome to my Portfolio # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   my personal cyber blog
@@ -164,6 +164,7 @@ pwa:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
 paginate: 10
+paginate_path: "/blog/page:num/"
 
 # The base URL of your site
 baseurl: ""

@@ -3,12 +3,16 @@
 - type: github
   icon: "fab fa-github"
 
-#- type: linkedin
-#  icon: 'fab fa-linkedin'   # icons powered by <https://fontawesome.com/>
-#  url:  'https://www.linkedin.com/in/shibasis-choudhury-b5a384312/'                  # Fill with your Linkedin homepage
+- type: linkedin
+  icon: 'fab fa-linkedin'   # icons powered by <https://fontawesome.com/>
+  url:  'https://www.linkedin.com/in/shibasis-choudhury-b5a384312/'                  # Fill with your Linkedin homepage
 
-- type: twitter
-  icon: "fa-brands fa-x-twitter"
+- type: HackTheBox
+  icon: 'fa-solid fa-cube'   # icons powered by <https://fontawesome.com/>
+  url:  'https://profile.hackthebox.com/profile/019d3802-7348-7256-bbca-dfa9b5ed2ad1?utm_medium=copy_url'  
+
+#- type: twitter
+#  icon: "fa-brands fa-x-twitter"
 
 - type: email
   icon: "fas fa-envelope"
