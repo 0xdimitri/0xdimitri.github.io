@@ -142,14 +142,14 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
 ## Featured projects
 
 <div class="pf-grid">
-  <a class="pf-card" href="https://github.com/0xdimitri/REPO-NAME" target="_blank" rel="noopener">
-    <div class="pf-title">Recon framework</div>
-    <p>Automated recon pipeline: subdomain enumeration, DNS and HTTP probing, port scanning, Nuclei scans, and GitHub dorking.</p>
-    <span class="pf-chip">Python</span><span class="pf-chip">Nuclei</span><span class="pf-chip">Recon</span>
+  <a class="pf-card" href="https://github.com/0xdimitri/netcat" target="_blank" rel="noopener">
+    <div class="pf-title">Netcat</div>
+    <p>A Python reimplementation of core netcat functionality, built for network communication, remote command execution, and file transfer</p>
+    <span class="pf-chip">Python</span><span class="pf-chip">Networking</span>
   </a>
-  <a class="pf-card" href="https://github.com/0xdimitri/REPO-NAME" target="_blank" rel="noopener">
-    <div class="pf-title">Netcat in Python</div>
-    <p>Netcat reimplementation with a full README and writeup.</p>
+  <a class="pf-card" href="https://github.com/0xdimitri/tcpproxy" target="_blank" rel="noopener">
+    <div class="pf-title">tcpproxy</div>
+    <p>A transparent TCP proxy for intercepting, logging, and modifying traffic between a client and a remote host.</p>
     <span class="pf-chip">Python</span><span class="pf-chip">Networking</span>
   </a>
   <!-- Add a card here only once the repo has a real README (C2, AD lab, payload framework) -->
@@ -159,12 +159,14 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
 
 <div class="pf-grid">
 
-  <a class="pf-card" href="https://CREDENTIAL-LINK" target="_blank" rel="noopener">
-    <div class="pf-title">Google Cybersecurity Professional Certificate</div>
-        <span class="pf-chip">Google</span>
+  
+  <div class="pf-card">
+    <a href="{{ '/assets/Coursera-DSTBWDZKOBSS.pdf' | relative_url }}" target="_blank" rel="noopener"><div class="pf-title">Google Cybersecurity Professional Certificate</div></a>
+    <span class="pf-chip">Google</span>
     <span class="pf-chip">Certification</span>
     <span class="pf-chip done">Completed</span>
-  </a>
+    <a href="https://coursera.org/verify/professional-cert/DSTBWDZKOBSS" target="_blank" rel="noopener"><span class="pf-chip done">verify</span></a>
+  </div>
 <a class="pf-card" href="#certifications-and-training"> <!-- target="_blank" rel="noopener"-->
     <div class="pf-title">Burp Suite Certified Practitioner (BSCP)</div>
     <span class="pf-chip">PortSwigger</span>
