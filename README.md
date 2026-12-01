@@ -1,6 +1,6 @@
 # [0xdimitri.github.io](https://0xdimitri.github.io)
 
-Personal blog where I post CTF writeups, security research, and findings.
+Portfolio with my blog where I post CTF writeups, security research, and findings.
 
 Built with Jekyll + Chirpy. Posts go up after machines retire or when I have something worth writing.
 
@@ -8,5 +8,3 @@ Built with Jekyll + Chirpy. Posts go up after machines retire or when I have som
 - Jekyll (Chirpy theme)
 - GitHub Pages
 
-## Contact
-- GitHub: [0xdimitri](https://github.com/0xdimitri)

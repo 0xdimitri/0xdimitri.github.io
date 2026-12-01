@@ -37,7 +37,7 @@ PORT   STATE SERVICE VERSION
 If we visit the port 80, we get prompted with a login form, so to access it we'll have to get the credentials first from somewhere, and that leaves the ssh but we don't have the ssh credentials as well, nice (you chose this life bro don't blame the machine). We will look for exploits using the info we got from the nmap scan.
 
 ## Vulnerability Assessment
-Okay so it is running OpenSSH 10.6 (protocol 2.0), now after some research I found out this specific version of OpenSSH has a [CVE-2026-123158](https://www.ox.security/blog/openssh-authentication-bypass-cve-2026-123158/){:target="_blank" rel="noopener"} aka `*sshole` (yes). It was very messy to understand yet it sounded so simple (it is very simple), thanks to **Ozgun Kultekin** for his amazing website [here](https://sshhole.com/){:target="_blank" rel="noopener"}, he explained it wayy easy and in the end you can perform and see too how easy it is to crack it.
+Okay so it is running OpenSSH 10.6 (protocol 2.0), now after some research I found out this specific version of OpenSSH has a [CVE-2026-123158](https://www.ox.security/blog/openssh-authentication-bypass-cve-2026-123158/) aka `*sshole` (yes). It was very messy to understand yet it sounded so simple (it is very simple), thanks to **Ozgun Kultekin** for his amazing website [here](https://sshhole.com/), he explained it wayy easy and in the end you can perform and see too how easy it is to crack it.
 
 ![](sshole.png){: .shadow w="800"}
 
@@ -82,7 +82,7 @@ Docker 29.5.0. Lets check if it has any CVE.
 
 ![](cve.png){: .shadow w="800"}
 
-### [CVE-2026-41567](https://github.com/advisories/GHSA-x86f-5xw2-fm2r){:target="_blank" rel="noopener"}
+### [CVE-2026-41567](https://github.com/advisories/GHSA-x86f-5xw2-fm2r )
 Now what does it say: 
 > When a user uploads a compressed archive into a container, a malicious image can execute arbitrary code with daemon (host root) privileges.
 
