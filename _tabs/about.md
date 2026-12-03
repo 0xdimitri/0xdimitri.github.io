@@ -40,7 +40,7 @@ button.pf-btn { background: transparent; cursor: pointer; font: inherit; font-we
   .pf-title { font-weight: 700; font-size: 1.05rem; color: var(--heading-color); margin-bottom: .25rem; }
   .pf-meta { font-size: .85rem; color: var(--text-muted-color); }
   .pf-sn p { margin: .5rem 0 .6rem; font-size: .92rem; }
-  .pf-stat b { display: block; font-size: 1.7rem; color: var(--heading-color); }
+  .pf-stat b { display: block; font-size: 1.5rem; color: var(--heading-color); }
   .pf-chip {
     display: inline-block; padding: .1rem .6rem; margin: .15rem .15rem 0 0;
     border-radius: 1rem; font-size: .78rem;
@@ -88,6 +88,8 @@ button.pf-btn { background: transparent; cursor: pointer; font: inherit; font-we
     background: var(--card-bg, transparent); color: inherit;
     text-decoration: none !important; transition: .15s;
   }
+  .pf-card.pf-stat { line-height: 1.5; }
+.pf-stat b { line-height: 1.2; }
   .pf-card, .pf-sn { box-shadow: 6px 6px 15px rgba(0,0,0,.18); }
   a.pf-card:hover { box-shadow: 0 6px 15px rgba(15, 27, 0, 0.28); }
   div.pf-card:hover { box-shadow: 6px 6px 15px rgba(15, 27, 0,.28); }
@@ -95,7 +97,7 @@ button.pf-btn { background: transparent; cursor: pointer; font: inherit; font-we
   .pf-title { font-weight: 700; font-size: 1.05rem; color: var(--heading-color); margin-bottom: .25rem; }
   .pf-meta { font-size: .85rem; color: var(--text-muted-color); }
   .pf-card p { margin: .5rem 0 .6rem; font-size: .92rem; }
-  .pf-stat b { display: block; font-size: 1.7rem; color: var(--heading-color); }
+  .pf-stat b { display: block; font-size: 1.5rem; color: var(--heading-color); }
   .pf-chip {
     display: inline-block; padding: .1rem .6rem; margin: .15rem .15rem 0 0;
     border-radius: 1rem; font-size: .78rem;
@@ -110,25 +112,26 @@ button.pf-btn { background: transparent; cursor: pointer; font: inherit; font-we
   .pf-skill > .pf-meta { display: block; margin-bottom: .3rem; font-weight: 600; }
 </style>
 <div class="pf-name">Hello, I'm Shibasis</div>
-<p class="pf-lead">ewfwefwefwefefw</p>
+<p class="pf-lead">Penetration testing student with hands-on Hack The Box (HTB) and CTF experience.Developing a custom Command & Control (C2) framework. Online as 0xdimitri</p>
 
 <div>
   <a class="pf-btn primary" href="https://github.com/0xdimitri"  ><i class="fab fa-github"></i> GitHub</a>
   <a class="pf-btn" href="http://www.linkedin.com/in/shibasis-choudhury-b5a384312"  ><i class="fab fa-linkedin"></i> LinkedIn</a>
-  <a class="pf-btn" href="https://profile.hackthebox.com/profile/019d3802-7348-7256-bbca-dfa9b5ed2ad1?utm_medium=copy_url"  ><i class="fas fa-cube"></i> Hack The Box</a>
-  <a class="pf-btn" href="mailto:shibasis271@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+  <a class="pf-btn" href="mailto:shibasis271@gmail.com"><i class="fas fa-envelope"></i>Email</a>
+  <a class="pf-btn" href="https://profile.hackthebox.com/profile/019d3802-7348-7256-bbca-dfa9b5ed2ad1?utm_medium=copy_url"  ><i class="fas fa-cube"></i>HTB</a>
+  <a class="pf-btn" href="{{ '/blog' | relative_url }}"><i class="fa-solid fa-quote-left"></i>Blog</a>
   <a class="pf-btn" href="{{ '/assets/resume.pdf' | relative_url }}"
    data-pdf="{{ '/assets/resume.pdf' | relative_url }}" data-title="Resume"><i class="fas fa-file-arrow-down"></i> Resume</a>
 </div>
 
 <div class="pf-grid">
-  <div class="pf-card pf-stat"><b>eJPT</b><span class="pf-meta">INE certified eLearnSecurity Junior Penetration Tester</span></div>
-  <div class="pf-card pf-stat"><b>Top 10%</b><span class="pf-meta">HTB Cyber Apocalypse 2026, out of ~6,700 teams</span></div>
-  <div class="pf-card pf-stat"><b>sfbsb</b><span class="pf-meta">Most of it completed</span></div>
+  <div class="pf-card pf-stat"><b>eJPT certified</b><span class="pf-meta">INE certified eLearnSecurity Junior Penetration Tester</span></div>
+  <div class="pf-card pf-stat"><b>WebApplication Pentesting</b><span class="pf-meta"></span></div>
+  <div class="pf-card pf-stat"><b>Malware <br>Development</b><span class="pf-meta"></span></div>
 </div>
 
 ## Story
-
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras dictum eleifend ultrices. Praesent fermentum sagittis elementum. Aenean efficitur, elit non iaculis pulvinar, metus leo consectetur eros, et feugiat nibh turpis feugiat est. Etiam ut nulla lacus. Fusce quis purus mi. Donec rutrum tortor tempor felis tincidunt molestie. Mauris feugiat volutpat ipsum quis tristique. Nullam in mollis enim. Vestibulum ac risus nisl. Etiam tempus nulla nisi, et hendrerit augue auctor sed. Integer nunc orci, rhoncus sit amet malesuada vitae, varius a augue. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Morbi non condimentum libero, at consequat sem. Phasellus at metus tincidunt ex ultricies auctor non sit amet nisi. 
 I'm a mechanical engineering student at NIT Durgapur who moved into offensive security. **[One or two sentences on what pulled you in: the first box you rooted, a CTF, a bug. Write this part yourself.]**
 
 Since then I've learned by doing: HTB machines and labs, CTFs, and building my own tools. I publish writeups here so the reasoning is on the page, not just the flag.
@@ -225,7 +228,6 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
    data-pdf="{{ '/assets/ctf-cert.pdf' | relative_url }}" data-title="Certificate">
     <div class="pf-title">HTB Cyber Apocalypse 2026</div>
     <span class="pf-chip done">Team Rank: 630/6744 </span>
-    <p>Challenges across crypto, reversing, web, hardware, forensics, and OSINT.</p>
   </a>
   <!-- Add each CTF you want to list: name, placement, one line on what you solved -->
 </div>
@@ -262,12 +264,12 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
   </a>
 </div>
 
-> Currently working toward eJPT, BSCP & Building a Custom C2 Framework.
+<!-- Currently working toward eJPT, BSCP & Building a Custom C2 Framework.
 {: .prompt-info }
-
+-->
 ## Contact
 
-Open to offensive security internships. The fastest way to reach me is [email](mailto:you@example.com) or [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE).
+Open to offensive security internships. The fastest way to reach me is [email](mailto:shibasis271@gmail.com) or [LinkedIn](http://www.linkedin.com/in/shibasis-choudhury-b5a384312).
 
 <dialog class="pf-modal" id="pf-modal">
   <div class="pf-modal-bar">
