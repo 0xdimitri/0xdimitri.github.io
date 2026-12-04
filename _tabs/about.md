@@ -328,13 +328,13 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
   </div>
 
   <div class="pf-proj-card">
-    <img class="pf-proj-banner" src="/assets/img/pw/img2.jpg" alt="Recon framework">
+    <img class="pf-proj-banner" src="/assets/img/doubletake/img.png" alt="Recon framework">
     <div class="pf-proj-body">
       <div class="pf-proj-top">
-  <div class="pf-proj-title">Astra - A Command and Control framework</div>
+  <div class="pf-proj-title">DoubleTake - Hack The Box Walkthrough</div>
   <div class="pf-proj-right">
-    <span class="pf-status shipped"><span class="dot"></span>Shipped</span>
-    <a class="pf-proj-ext" href="https://github.com/0xdimitri/REPO-NAME"  ><i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></a>
+    <span class="pf-status shipped"><span class="dot"></span>Published</span>
+    <a class="pf-proj-ext" href="/posts/doubletake/"  ><i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></a>
   </div>
 </div>
       <div class="pf-proj-meta">Personal project · built from scratch</div>
@@ -347,10 +347,10 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
       </div>
     </div>
   </div>
-  <!-- second card, same pattern -->
 </div>
 
-<!-- <div class="pf-proj-grid cols-3">
+<div class="pf-proj-grid cols-3">
+
   <div class="pf-proj-card">
     <img class="pf-proj-banner" src="/assets/img/pw/img.jpg" alt="Recon framework">
     <div class="pf-proj-body">
@@ -371,6 +371,7 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
       </div>
     </div>
   </div>
+
   <div class="pf-proj-card">
     <img class="pf-proj-banner" src="/assets/img/pw/img3.jpg" alt="Recon framework">
     <div class="pf-proj-body">
@@ -390,6 +391,7 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
       </div>
     </div>
   </div>
+
   <div class="pf-proj-card">
     <img class="pf-proj-banner" src="/assets/img/pw/img4.jpg" alt="Recon framework">
     <div class="pf-proj-body">
@@ -406,7 +408,8 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
       </div>
     </div>
   </div>
-</div> -->
+
+</div>
 
 ## <b>Certifications & Training</b>
 
