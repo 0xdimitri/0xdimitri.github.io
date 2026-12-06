@@ -1,12 +1,12 @@
 ---
-title: DoubleTake - Hack The Box Walkthrough
+title: DoubleTake - HTB Machine Walkthrough
 date: 2026-11-13 00:00:00 +/-0530
-categories: [Hack The Box Writeups, Easy Linux]
+categories: [HTB Machine Writeups, Easy]
 tags: [cve-2026-123158,ssh,cve-2026-41567,docker,linux] 
 media_subpath: /assets/img/doubletake/
 image: img.png
 ---
-DoubleTake is a CVE focused machine, what I mean by that is it does not get exploited by normal exploitation techniques like you'd expect in a web app. We start with a CVE and go forward with it to get a RCE then exploit another CVE to get higher privilege. I know all exploitations are registered as some CVE but these are of the type you'll learn when you read the CVE for that specific vulnerability.
+DoubleTake is a CVE based machine, what I mean by that is it does not get exploited by normal exploitation techniques like you'd expect in a app. We start with a CVE and go forward with it to get a RCE then exploit another CVE to get higher privilege. I know all exploitations are registered as some CVE but these are of the type you'll learn when you read the CVE for that specific vulnerability.
 
 Let's start.
 
@@ -20,10 +20,10 @@ PORT   STATE SERVICE
 22/tcp open  ssh
 80/tcp open  http
 ```
-so port 22, 80 are open, we'll run a full scan for some additional info
+so port 22, 80 are open, we'll run a version and script scan for some additional info
 
 ```terminal
-└─$ nmap 10.129.55.79 -A -p80,22
+└─$ nmap 10.129.55.79 -sV -sC -p80,22
 
 PORT   STATE SERVICE VERSION
 22/tcp open  ssh     OpenSSH 10.6 (protocol 2.0)

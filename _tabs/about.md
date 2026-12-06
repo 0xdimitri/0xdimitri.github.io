@@ -328,7 +328,7 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
   </div>
 
   <div class="pf-proj-card">
-    <img class="pf-proj-banner" src="/assets/img/doubletake/img.png" alt="Recon framework">
+    <img class="pf-proj-banner" src="/assets/img/doubletake/img1.png" alt="Recon framework">
     <div class="pf-proj-body">
       <div class="pf-proj-top">
   <div class="pf-proj-title">DoubleTake - Hack The Box Walkthrough</div>
@@ -338,12 +338,12 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
   </div>
 </div>
       <div class="pf-proj-meta">Personal project · built from scratch</div>
-      <p class="pf-proj-desc">Automated recon pipeline: subdomain enumeration, DNS/HTTP probing, port scanning, Nuclei scans, and GitHub dorking.</p>
+      <p class="pf-proj-desc">DoubleTake is a CVE based machine, what I mean by that is it does not get exploited by normal exploitation techniques like you'd expect in a app. We start with a CVE and go forward with it to get a RCE then exploit another CVE to get higher privilege.</p>
       <div class="pf-proj-foot">
         <div class="pf-proj-tags">
-          <span class="pf-chip">Python</span><span class="pf-chip">Nuclei</span><span class="pf-chip">Recon</span>
+          <span class="pf-chip">ssh</span><span class="pf-chip">cve-2026-41567</span><span class="pf-chip">cve-2026-123158</span>
         </div>
-        <a class="pf-btn" href="https://github.com/0xdimitri/REPO-NAME"  ><i class="fab fa-github"></i> Source</a>
+        <a class="pf-btn" href="/posts/doubletake/"><i class="fa-solid fa-quote-left"></i>Writeup</a>
       </div>
     </div>
   </div>
