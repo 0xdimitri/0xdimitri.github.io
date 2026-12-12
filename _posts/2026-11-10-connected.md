@@ -1,8 +1,8 @@
 ---
 title: Connected - Hack The Box Walkthrough
 date: 2026-11-10 00:00:00 +/-0530
-categories: [Hack The Box Writeups, Easy]
-tags: [cve-2025-57819,sqli,cronjobs] 
+categories: [HTB Machine Writeups, Easy]
+tags: [cve-2025-57819,sqli,cronjobs,linux] 
 media_subpath: /assets/img/connected/
 image: img.jpg
 ---
