@@ -7,9 +7,16 @@
 
 .card-wrapper {
   box-shadow: 6px 6px 15px rgba(0, 0, 0, 0.16) !important;
-  transition: box-shadow 0.2s ease-in-out;
+  transition: box-shadow 0.2s ease-in-out; 
 }
 
 .card-wrapper:hover {
   box-shadow: 6px 6px 19px rgba(0, 0, 0, 0.24) !important;  border-color: #9fef00 !important; transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  body {
+    padding-left: calc(env(safe-area-inset-left, 0px) + 0.5rem) !important;
+    padding-right: calc(env(safe-area-inset-right, 0px) + 0.5rem) !important;
+  }
 }

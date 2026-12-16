@@ -228,8 +228,7 @@ html[data-bs-theme="light"] .pf-tl-nav { border-top-color: rgba(0,0,0,.08); }
 html[data-bs-theme="light"] .pf-tl-nav button { border-color: rgba(0,0,0,.3); color: #111; }
 
 /*--------padding for mobile---------------*/
-.pf-page { padding: 0 1rem; }
-@media (min-width: 761px) { .pf-page { padding: 0; } }
+
 
 /*----------*/
 .pf-proj-ext,
@@ -240,72 +239,107 @@ a:has(.pf-chip.ver):hover,
   text-decoration: none !important;
   border-bottom: none !important;
 }
+a:has(.pf-chip.done),
+a:has(.pf-chip.done):hover,
+.pf-chip.done {
+  text-decoration: none !important;
+  border-bottom: none !important;
+}
+a:has(.pf-chip.pf-stat),
+a:has(.pf-chip.pf-stat):hover,
+.pf-chip.done {
+  text-decoration: none !important;
+  border-bottom: none !important;
+}
+a:has(.pf-btn),
+a:has(.pf-btn):hover,
+.pf.btn {
+  text-decoration: none !important;
+  border-bottom: none !important;
+  color: var(--text-color) !important;
+}
+
+
 </style>
 <div class="pf-page" markdown="1">
 <div class="pf-name">Hello, I'm Shibasis</div>
 <p class="pf-lead">Penetration testing student with hands-on Hack The Box (HTB) and CTF experience. Developing a custom Command & Control (C2) framework with custom agent. Online as 0xdimitri</p>
 
 <div>
-  <a class="pf-btn primary" href="https://github.com/0xdimitri"  ><i class="fab fa-github"></i> GitHub</a>
-  <a class="pf-btn" href="http://www.linkedin.com/in/shibasis-choudhury-b5a384312"  ><i class="fab fa-linkedin"></i> LinkedIn</a>
-  <a class="pf-btn" href="mailto:shibasis271@gmail.com"><i class="fas fa-envelope"></i>Email</a>
-  <a class="pf-btn" href="https://profile.hackthebox.com/profile/019d3802-7348-7256-bbca-dfa9b5ed2ad1?utm_medium=copy_url"  ><i class="fas fa-cube"></i>HTB</a>
-  <a class="pf-btn" href="{{ '/blog' | relative_url }}"><i class="fa-solid fa-quote-left"></i>Blog</a>
-  <a class="pf-btn" href="{{ '/assets/pdf/resume.pdf' | relative_url }}"
-   data-pdf="{{ '/assets/pdf/resume.pdf' | relative_url }}" data-title="Resume"><i class="fas fa-file-arrow-down"></i> Resume</a>
+  <a href="https://github.com/0xdimitri"  ><span class="pf-btn primary"><i class="fab fa-github"></i> GitHub</span></a>
+  <a href="http://www.linkedin.com/in/shibasis-choudhury-b5a384312"  ><span class="pf-btn"><i class="fab fa-linkedin"></i> LinkedIn</span></a>
+  <a href="mailto:shibasis271@gmail.com"><span class="pf-btn"><i class="fas fa-envelope"></i>Email</span></a>
+  <a href="https://profile.hackthebox.com/profile/019d3802-7348-7256-bbca-dfa9b5ed2ad1?utm_medium=copy_url"  ><span class="pf-btn"><i class="fas fa-cube"></i>HTB</span></a>
+  <a href="{{ '/blog' | relative_url }}"><span class="pf-btn"><i class="fa-solid fa-quote-left"></i>Blog</span></a>
+  <a href="{{ '/assets/pdf/resume.pdf' | relative_url }}"
+   data-pdf="{{ '/assets/pdf/resume.pdf' | relative_url }}" data-title="Resume"><span class="pf-btn"><i class="fas fa-file-arrow-down"></i> Resume</span></a>
 </div>
 
 <div class="pf-grid">
-  <div class="pf-card pf-stat"><b>eJPT certified</b><span class="pf-meta">INE certified eLearnSecurity Junior Penetration Tester</span></div>
+  <div class="pf-card pf-stat"><b>eJPT certified</b><span class="pf-meta">204089539 | 15-12-2026</span></div>
   <div class="pf-card pf-stat"><b>WebApplication Pentesting</b><span class="pf-meta"></span></div>
   <div class="pf-card pf-stat"><b>Malware Development</b><span class="pf-meta"></span></div>
 </div>
 
-## <b>Story</b>
+## <b>Hello, friend.</b>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras dictum eleifend ultrices. Praesent fermentum sagittis elementum. Aenean efficitur, elit non iaculis pulvinar, metus leo consectetur eros, et feugiat nibh turpis feugiat est. Etiam ut nulla lacus. Fusce quis purus mi. Donec rutrum tortor tempor felis tincidunt molestie.
-I'm a mechanical engineering student at NIT Durgapur who moved into offensive security. **[One or two sentences on what pulled you in: the first box you rooted, a CTF, a bug. Write this part yourself.]**
+Yeah, I'm talking to you again, even though we both know you're just a process running in the back of my head. 
 
-Since then I've learned by doing: HTB machines and labs, CTFs, and building my own tools. I publish writeups here so the reasoning is on the page, not just the flag.
+I know, another portfolio. Another clean UI, a few carefully curated links, and a polite little pitch about passion and synergy. Everyone loves a clean "About Me" page. A bold title, three bullet points, a polite little lie about passion and synergy. They package themselves like SaaS products and pray nobody reads the source code. You already know the default script, and frankly, it's exhausting. 
 
-### <b>How it came together</b>
+
+<!-- 
+  So you actually opened the source. i guess you are cool enough to not be corporate enough.
+  look i'm just a 20y old kid who is kind of obsessed with elliot and dreams to become as good as him before i reach his age. pls hire me i need to learn :) 
+  -->
+
+
+
+Here's what actually runs under the hood: I build things, I break them to see where they leak, and I fix the parts everyone else ignored because it wasn't in the spec. I don't care about vanity metrics or loud rooms. I care about clean architecture, quiet execution, and systems that don't collapse the second someone looks at them wrong. I am learning, breaking stuff, one stuff at a time.
+
+Every system has a boot sequence. You don't get to the clean execution without seeing the early crashes, the rewrites, and the incremental patches. Here's the trace log up to now.
+
+
+### <b>Trace log</b>
 
 <div class="pf-snake">
   <div class="pf-sn" tabindex="0" role="button" aria-expanded="false">
-  <div class="pf-tl-date">[YEAR] <span class="pf-tl-toggle">+</span></div>
-  <div class="pf-tl-title">Mechanical engineering</div>
-  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras dictum eleifend ultrices. Praesent fermentum sagittis elementum. Aenean efficitur, elit non iaculis pulvinar, metus leo consectetur eros, et feugiat nibh turpis feugiat est. Etiam ut nulla lacus. Fusce quis purus mi. Donec rutrum tortor tempor felis tincidunt molestie.</p>
+  <div class="pf-tl-date">2011-2017 <span class="pf-tl-toggle">+</span></div>
+  <div class="pf-tl-title">The Beginning</div>
+  <p>I was 5 when I had my first desktop computer. My uncle gave it to me. It was a big box with Windows XP running on it. I deleted "My Computer" a few months later and then cried a lot cause I couldn't find it lol. Many things happened, I crashed my Windows a lot, and once I forgot my password and had to completely wipe everything off. It was a big deal for me; it felt like someone erased my world cause I made a mess. Fast forward to 2015, and I could boot up a new Windows using a USB on my own. yayy</p>
 </div>
   <div class="pf-sn" tabindex="0" role="button" aria-expanded="false">
-  <div class="pf-tl-date">[YEAR] <span class="pf-tl-toggle">+</span></div>
-    <div class="pf-tl-title">Google Cybersecurity Certificate</div>
-    <p>[What it gave you.]</p>
+  <div class="pf-tl-date">2020-2022 <span class="pf-tl-toggle">+</span></div>
+    <div class="pf-tl-title">The Spark</div>
+    <p>It was COVID, and I was searching for new stuff to do (as we all were). Well, it is pretty evident what I found. I searched "learn hacking" and Udemy popped up. I completed it, and IT WAS FUN. But I did not continue it further cause it felt like what will I even do with this rn (I should have continued, but I played games,I'm sorry). I never left it tho; I always learnt small stuff here and there. Then I wanted to run Kali on bare metal, so I learned dual booting, and it was a nightmare as my motherboard didn't had the drivers. </p>
   </div>
   <div class="pf-sn" tabindex="0" role="button" aria-expanded="false">
-  <div class="pf-tl-date">[YEAR] <span class="pf-tl-toggle">+</span></div>
+  <div class="pf-tl-date">2025 <span class="pf-tl-toggle">+</span></div>
+    <div class="pf-tl-title">College</div>
+    <p>"My college discipline is Mechanical Engineering cause I'm stupid, I thought I would manage, so I chose a better college with a major I won't be following (it's common in India). I should have gone with the CS majors I was getting in some lower-tier NITs. Keeping all that aside, it was 1st yr, I was not really exploring; I pretty much knew what I wanted to do. I searched and found NetworkChuck and The Cyber Mentor, Heath had almost everything a beginner needs for Active Directory on his channel. (goldmine)</p>
+  </div>
+  <div class="pf-sn" tabindex="0" role="button" aria-expanded="false">
+  <div class="pf-tl-date"> 2025 <span class="pf-tl-toggle">+</span></div>
+    <div class="pf-tl-title">Mr Robot</div>
+    <p>I don't think I need to explain after my intro before. I'm obsessed with Elliot. The amount of skill he possesses is of such massive scale I can only start to gauge its range. When I started watching Mr. Robot, it hit me like a bus every time that I love this field, I want to be in this, I want to learn, I want to grow, and I definitely want to be like him before I reach his age. That's the goal. I'm grateful I found this cause I enjoy the time I'm studying and learning cyber, and I want to learn more, and it's a great feeling doing the shit you love.</p>
+  </div>
+  
+  <div class="pf-sn" tabindex="0" role="button" aria-expanded="false">
+  <div class="pf-tl-date">Jan 2026<span class="pf-tl-toggle">+</span></div>
     <div class="pf-tl-title">Hack The Box</div>
-    <p>[The first box that clicked.]</p>
+    <p>This has to be the greatest resource for learning cybersecurity in a very addictive way. I am grateful to the Discord folks who recommended HTB so aggressively I had to check it out, and IT IS SO GOOOOOD. It is extremely addictive, and it is difficult to follow at first as I came from watching videos to now reading text. I got my academy subscription and started my first CWES path. It felt like I'm being introduced to a whole diff world rn, like really, just changing one ID can make the backend server think I'm some diff guy? Crazy.</p>
   </div>
   <div class="pf-sn" tabindex="0" role="button" aria-expanded="false">
-  <div class="pf-tl-date">[YEAR] <span class="pf-tl-toggle">+</span></div>
-    <div class="pf-tl-title">HTB CWES</div>
-    <p>[What it proved.]</p>
+  <div class="pf-tl-date">Apr 2026 <span class="pf-tl-toggle">+</span></div>
+    <div class="pf-tl-title">PortSwigger & Projects</div>
+    <p>After almost completing the CWES path, I learned there is a lot more I can learn that is not included in the academy subscription, i.e., in the PortSwigger Academy. I started completing labs I already knew from my CWES, and it has much more to offer in those topics as well, later new topics. I soon plan to take the BSCP exam. I did build some minor projects, but then I was like, can I build my own Metasploit (cause it was my first tool and it's cool)? Found out they are called C2 servers. rn I'm building one of mine. It's called Astra.</p>
   </div>
-  <div class="pf-sn" tabindex="0" role="button" aria-expanded="false">
-  <div class="pf-tl-date">[YEAR] <span class="pf-tl-toggle">+</span></div>
-    <div class="pf-tl-title">Cyber Apocalypse, top 10%</div>
-    <p>[What you solved.]</p>
   </div>
-  <div class="pf-sn" tabindex="0" role="button" aria-expanded="false">
-  <div class="pf-tl-date">[YEAR] <span class="pf-tl-toggle">+</span></div>
-    <div class="pf-tl-title">Recon framework and this blog</div>
-    <p>[Why you started building publicly.]</p>
-  </div>
-</div>
 
 ## <b>Featured Projects & Writeups</b>
 
 <div class="pf-proj-grid cols-2">
+
   <div class="pf-proj-card">
     <img class="pf-proj-banner" src="/assets/img/pw/img1.jpg" alt="Recon framework">
     <div class="pf-proj-body">
@@ -322,7 +356,7 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
         <div class="pf-proj-tags">
           <span class="pf-chip">Python</span><span class="pf-chip">Network</span><span class="pf-chip">Socket</span>
         </div>
-        <a class="pf-btn" href="https://github.com/0xdimitri/netcat"><i class="fab fa-github"></i>Source</a>
+        <a href="https://github.com/0xdimitri/netcat"><span class="pf-btn"><i class="fab fa-github"></i>Source</span></a>
       </div>
     </div>
   </div>
@@ -337,60 +371,56 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
     <a class="pf-proj-ext" href="/posts/doubletake/"  ><i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></a>
   </div>
 </div>
-      <div class="pf-proj-meta">Personal project · built from scratch</div>
-      <p class="pf-proj-desc">DoubleTake is a CVE based machine, what I mean by that is it does not get exploited by normal exploitation techniques like you'd expect in a app. We start with a CVE and go forward with it to get a RCE then exploit another CVE to get higher privilege.</p>
+      <div class="pf-proj-meta">Machine writeup</div>
+      <p class="pf-proj-desc">A CVE-driven Hack The Box challenge centered on vulnerability chaining, leveraging an initial known exploit for Remote Code Execution (RCE) before pivoting into a second CVE for full privilege escalation.</p>
       <div class="pf-proj-foot">
         <div class="pf-proj-tags">
           <span class="pf-chip">ssh</span><span class="pf-chip">cve-2026-41567</span><span class="pf-chip">cve-2026-123158</span>
         </div>
-        <a class="pf-btn" href="/posts/doubletake/"><i class="fa-solid fa-quote-left"></i>Writeup</a>
+        <a href="/posts/doubletake/"><span class="pf-btn"><i class="fa-solid fa-quote-left"></i>Writeup</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="pf-proj-card">
+    <div class="pf-proj-body">
+      <div class="pf-proj-top">
+       <div class="pf-proj-title">Astra - A Command & Control Framework</div>
+       <div class="pf-proj-right">
+      </div>
+    </div>
+      <div class="pf-proj-meta">Red team tooling · from scratch</div>
+      <p class="pf-proj-desc">A custom-built Command and Control (C2) framework featuring a dedicated operator server and custom implant agent for secure tasking, session management, and encrypted communications. Engineered with a modular architecture to support external payload staging and custom execution loaders in controlled adversary simulation labs.</p>
+      <div class="pf-proj-foot">
+        <div class="pf-proj-tags">
+          <span class="pf-chip">Adversary Simulation</span><span class="pf-chip">Python</span><span class="pf-chip">Cryptography</span><span class="pf-chip">Networking</span>
+        </div>
+        <span class="pf-status inprog"><span class="dot"></span>In progress</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="pf-proj-card">
+    <div class="pf-proj-body">
+      <div class="pf-proj-top">
+       <div class="pf-proj-title">SyscallCraft - A Modular Payload Development & EDR Evasion Toolkit</div>
+       <div class="pf-proj-right">
+      </div>
+    </div>
+      <div class="pf-proj-meta">Red team tooling · from scratch</div>
+      <p class="pf-proj-desc">A standalone payload engineering and endpoint evasion toolkit focused on low-level Windows internals, direct/indirect syscalls, and binary obfuscation. Built to analyze static and behavioral detection mechanisms and integrate seamlessly as the payload delivery layer for the Astra C2 framework.</p>
+      <div class="pf-proj-foot">
+        <div class="pf-proj-tags">
+          <span class="pf-chip">Malware Development</span><span class="pf-chip">Windows Internals</span><span class="pf-chip">Edr Evasion</span><span class="pf-chip">C</span>
+        </div>
+        <span class="pf-status inprog"><span class="dot"></span>In progress</span>
       </div>
     </div>
   </div>
 </div>
+    
+<!-- <div class="pf-proj-grid cols-3">
 
-<div class="pf-proj-grid cols-3">
-
-  <div class="pf-proj-card">
-    <img class="pf-proj-banner" src="/assets/img/pw/img.jpg" alt="Recon framework">
-    <div class="pf-proj-body">
-      <div class="pf-proj-top">
-       <div class="pf-proj-title">Recon framework</div>
-       <div class="pf-proj-right">
-        <span class="pf-status shipped"><span class="dot"></span>Shipped</span>
-        <a class="pf-proj-ext" href="https://github.com/0xdimitri/REPO-NAME"  ><i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></a>
-      </div>
-    </div>
-      <div class="pf-proj-meta">Red team tooling · from scratch</div>
-      <p class="pf-proj-desc">Command-and-control framework with a custom agent.</p>
-      <div class="pf-proj-foot">
-        <div class="pf-proj-tags">
-          <span class="pf-chip">Python</span><span class="pf-chip">Networking</span>
-        </div>
-        <a class="pf-btn" href="https://github.com/0xdimitri/REPO-NAME"  ><i class="fab fa-github"></i> Source</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="pf-proj-card">
-    <img class="pf-proj-banner" src="/assets/img/pw/img3.jpg" alt="Recon framework">
-    <div class="pf-proj-body">
-      <div class="pf-proj-top">
-       <div class="pf-proj-title">Recon framework</div>
-       <div class="pf-proj-right">
-        <span class="pf-status shipped"><span class="dot"></span>Shipped</span>
-        <a class="pf-proj-ext" href="https://github.com/0xdimitri/REPO-NAME"  ><i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></a>
-      </div>
-    </div>
-      <div class="pf-proj-meta">Red team tooling · from scratch</div>
-      <p class="pf-proj-desc">Command-and-control framework with a custom agent.</p>
-      <div class="pf-proj-foot">
-        <div class="pf-proj-tags">
-          <span class="pf-chip">Python</span><span class="pf-chip">Networking</span>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <div class="pf-proj-card">
     <img class="pf-proj-banner" src="/assets/img/pw/img4.jpg" alt="Recon framework">
@@ -409,34 +439,34 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
     </div>
   </div>
 
-</div>
+</div> -->
 
 ## <b>Certifications & Training</b>
 
 <div class="pf-grid">
 
   <div class="pf-card">
-    <a href="{{ '/assets/pdf/ejpt.pdf' | relative_url }}"
-   data-pdf="{{ '/assets/ejpt.pdf' | relative_url }}" data-title="eJPT Certificate"><div class="pf-title">eLearnSecurity Junior Penetration Tester (eJPT)</div></a>
+    <div class="pf-title">eLearnSecurity Junior Penetration Tester (eJPT)</div>
     <span class="pf-chip">INE Security</span>
     <span class="pf-chip">Certification</span><br>
-    <span class="pf-chip done">Completed</span>
+    <a href="{{ '/assets/pdf/ejpt.pdf' | relative_url }}"
+   data-pdf="{{ '/assets/pdf/ejpt.pdf' | relative_url }}" data-title="eJPT Certificate"><span class="pf-chip done">view<i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></span></a>
+    <a href="https://certs.ine.com/51e92134-4b81-4d50-8067-d896dc5e97c3#acc.WdIwqlbO"  ><span class="pf-chip ver">verify<i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></span></a>
+  </div>
+  <div class="pf-card">
+    <div class="pf-title">Google Cybersecurity Professional Certificate</div>
+    <span class="pf-chip">Google</span>
+    <span class="pf-chip">Certification</span><br>
+     <a href="{{ '/assets/pdf/Coursera-DSTBWDZKOBSS.pdf' | relative_url }}"
+   data-pdf="{{ '/assets/pdf/Coursera-DSTBWDZKOBSS.pdf' | relative_url }}" data-title="Google Cybersecurity Professional Certificate"><span class="pf-chip done">view<i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></span></a>
     <a href="https://coursera.org/verify/professional-cert/DSTBWDZKOBSS"  ><span class="pf-chip ver">verify<i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></span></a>
   </div>
   <div class="pf-card">
-    <a href="{{ '/assets/pdf/Coursera-DSTBWDZKOBSS.pdf' | relative_url }}"
-   data-pdf="{{ '/assets/pdf/Coursera-DSTBWDZKOBSS.pdf' | relative_url }}" data-title="Google Cybersecurity Professional Certificate"><div class="pf-title">Google Cybersecurity Professional Certificate</div></a>
-    <span class="pf-chip">Google</span>
-    <span class="pf-chip">Certification</span><br>
-    <span class="pf-chip done">Completed</span>
-    <a href="https://coursera.org/verify/professional-cert/DSTBWDZKOBSS"  ><span class="pf-chip ver">verify<i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></span></a>
-  </div>
-<a class="pf-card" href="#certifications--training"> <!--  -->
-    <div class="pf-title">Burp Suite Certified Practitioner (BSCP)</div>
+     <div class="pf-title">Burp Suite Certified Practitioner (BSCP)</div>
     <span class="pf-chip">PortSwigger</span>
     <span class="pf-chip">Certification</span>
      <span class="pf-status inprog"><span class="dot"></span>In progress</span>
-  </a>
+  </div>
   <div class="pf-card">
     <div class="pf-title">HTB CWES Path</div>
     <span class="pf-chip">Training</span>
@@ -452,13 +482,6 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
     <div>
       <div class="pf-achieve-title">HTB Cyber Apocalypse 2026</div>
       <p class="pf-achieve-meta">Team Rank: 630/6,744</p>
-    </div>
-  </div>
-  <div class="pf-achieve-item">
-    <div class="pf-achieve-icon"><i class="fas fa-cube"></i></div>
-    <div>
-      <div class="pf-achieve-title">[Another CTF or achievement]</div>
-      <p class="pf-achieve-meta">[One line of detail]</p>
     </div>
   </div>
 </div>
@@ -500,7 +523,7 @@ Since then I've learned by doing: HTB machines and labs, CTFs, and building my o
 -->
 ## Contact
 
-Open to offensive security internships. The fastest way to reach me is [email](mailto:shibasis271@gmail.com) or [LinkedIn](http://www.linkedin.com/in/shibasis-choudhury-b5a384312).
+Open to VAPT and offensive security internships. Reach me at my [email](mailto:shibasis271@gmail.com) or [LinkedIn](http://www.linkedin.com/in/shibasis-choudhury-b5a384312).
 
 <dialog class="pf-modal" id="pf-modal">
   <div class="pf-modal-bar">

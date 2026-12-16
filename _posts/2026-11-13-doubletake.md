@@ -6,7 +6,7 @@ tags: [cve-2026-123158,ssh,cve-2026-41567,docker,linux]
 media_subpath: /assets/img/doubletake/
 image: img.png
 ---
-DoubleTake is a CVE based machine, what I mean by that is it does not get exploited by normal exploitation techniques like you'd expect in a app. We start with a CVE and go forward with it to get a RCE then exploit another CVE to get higher privilege. I know all exploitations are registered as some CVE but these are of the type you'll learn when you read the CVE for that specific vulnerability.
+DoubleTake is a CVE-driven Hack The Box machine that shifts away from traditional application-layer misconfigurations. Instead, the attack path relies on chaining known vulnerabilities, starting with an initial CVE to achieve RCE, followed by a second CVE for privilege escalation.
 
 Let's start.
 
@@ -39,16 +39,17 @@ If we visit the port 80, we get prompted with a login form, so to access it we'l
 ## Vulnerability Assessment
 Okay so it is running OpenSSH 10.6 (protocol 2.0), now after some research I found out this specific version of OpenSSH has a [CVE-2026-123158](https://www.ox.security/blog/openssh-authentication-bypass-cve-2026-123158/) aka `*sshole` (yes). It was very messy to understand yet it sounded so simple (it is very simple), thanks to **Ozgun Kultekin** for his amazing website [here](https://sshhole.com/), he explained it wayy easy and in the end you can perform and see too how easy it is to crack it.
 
-![](sshole.png){: .shadow w="800"}
+![](sshole.png){: .shadow w="900"}
 
 ## Initial Foothold
 It is really very easy, all you have to do is ssh as the alpine user, enter a pass (whatever you want) then enter another password >256 bytes and you are good to go
 
-![](alpinessh.png){: .shadow w="800"}
+![](alpinessh.png){: .shadow w="900"}
 
 And just like that you get a alpine shell. now lets try to cat the user flag
 
-![](flagfail.png){: .shadow .left w="405"}
+![](flagfail.png){: .shadow w="900"}
+
 
 Looks like we don't have the permission, no problem, then let's get the login credentials then of the web app. If we go the alpine user and list all the files we'll find a `.mozilla` folder and inside it, that folder will have another folder named `firefox` and inside it will be a file `zenatara.default`. That file will contain the credentials for the user bob. 
 
@@ -56,31 +57,31 @@ Looks like we don't have the permission, no problem, then let's get the login cr
 
 
 
-![](mozilla.png){: .shadow w="800"}
+![](mozilla.png){: .shadow w="900"}
 
 ```
 bob:CorrectHorseBatteryStaple
 ```
 nicee, now before going to the web app, lets try getting a ssh for bob using the credentials we got. If we succeed we can pwn the user. 
 
-![](user-flag.png){: .shadow w="800"}
+![](user-flag.png){: .shadow w="900"}
 
 okay **user pwned.**
 
 ## Privilege Escalation 
 Okay now as the user is pwned, let's visit the web using bob credentials. 
 
-![](chat.png){: .shadow w="800"}
+![](chat.png){: .shadow w="900"}
 
 We are given a AI chatbot, we cannot interact with it but we can read the chats. In the first chat if we look closely we will see it says the platform decompresses xz server-side, okay interesting.
 
 Let's look around a bit more
 
-![](dockerver.png){: .shadow w="800"}
+![](dockerver.png){: .shadow w="900"}
 
 Docker 29.5.0. Lets check if it has any CVE.
 
-![](cve.png){: .shadow w="800"}
+![](cve.png){: .shadow w="900"}
 
 ### [CVE-2026-41567](https://github.com/advisories/GHSA-x86f-5xw2-fm2r )
 Now what does it say: 
@@ -130,7 +131,7 @@ Doing this from inside `pkg` ensures the archive paths are relative (`usr/bin/xz
 ### Deploy
 When we try to use the web interface to deploy out exploit, we are prompted with expired token, looking around we'll see a deploy feature in api docs
 
-![](deploy.png){: .shadow w="800"}
+![](deploy.png){: .shadow w="900"}
 
 Using this let's upload our trojan in the root directory so when it extracts it replaces the original `usr/bin/xz`
 
@@ -140,7 +141,7 @@ curl -u bob:CorrectHorseBatteryStaple \
 -F 'workspace=/' \
 http://10.129.234.54/deploy
 ```
-![](upload1.png){: .shadow w="800"}
+![](upload1.png){: .shadow w="900"}
 
 Now let's craft a .xz switch that will trigger the `usr/bin/xz` and get us a reverse shell
 
@@ -155,11 +156,11 @@ curl -u bob:CorrectHorseBatteryStaple \
 -F 'workspace=/workspace' \
 http://10.129.55.79/deploy
 ```
-![](root-shell.png){: .shadow w="800"}
+![](root-shell.png){: .shadow w="900"}
 
 We can now cat out the flag
 
-![](rootflag.png){: .shadow w="800"}
+![](rootflag.png){: .shadow w="900"}
 
 And we **pwned the machine.**
 
