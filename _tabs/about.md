@@ -267,7 +267,7 @@ a:has(.pf-btn):hover,
 
 <div>
   <a href="https://github.com/0xdimitri"  ><span class="pf-btn primary"><i class="fab fa-github"></i> GitHub</span></a>
-  <a href="http://www.linkedin.com/in/shibasis-choudhury-b5a384312"  ><span class="pf-btn"><i class="fab fa-linkedin"></i> LinkedIn</span></a>
+  <a href="https://www.linkedin.com/in/shibasis-choudhury-b5a384312"  ><span class="pf-btn"><i class="fab fa-linkedin"></i> LinkedIn</span></a>
   <a href="mailto:shibasis271@gmail.com"><span class="pf-btn"><i class="fas fa-envelope"></i>Email</span></a>
   <a href="https://profile.hackthebox.com/profile/019d3802-7348-7256-bbca-dfa9b5ed2ad1?utm_medium=copy_url"  ><span class="pf-btn"><i class="fas fa-cube"></i>HTB</span></a>
   <a href="{{ '/blog' | relative_url }}"><span class="pf-btn"><i class="fa-solid fa-quote-left"></i>Blog</span></a>
@@ -523,13 +523,13 @@ Every system has a boot sequence. You don't get to the clean execution without s
 -->
 ## Contact
 
-Open to VAPT and offensive security internships. Reach me at my [email](mailto:shibasis271@gmail.com) or [LinkedIn](http://www.linkedin.com/in/shibasis-choudhury-b5a384312).
+Open to VAPT and offensive security internships. Reach me at my [email](mailto:shibasis271@gmail.com) or [LinkedIn](https://www.linkedin.com/in/shibasis-choudhury-b5a384312).
 
 <dialog class="pf-modal" id="pf-modal">
   <div class="pf-modal-bar">
     <span id="pf-modal-title"></span>
     <div>
-      <a class="pf-btn" id="pf-modal-dl" download><i class="fas fa-download"></i> Download</a>
+      <a class="pf-btn" id="pf-modal-dl" href="#" download><i class="fas fa-download"></i> Download</a>
       <button class="pf-btn" id="pf-modal-close" type="button"><i class="fas fa-xmark"></i> Close</button>
     </div>
   </div>
@@ -545,21 +545,30 @@ Open to VAPT and offensive security internships. Reach me at my [email](mailto:s
 </dialog>
 <script>
 (function () {
-  var m = document.getElementById('pf-modal'), f = document.getElementById('pf-modal-frame');
-  var phone = window.matchMedia('(max-width: 760px)').matches;
-  function close() { m.close(); }
+  var m = document.getElementById('pf-modal');
+  var f = document.getElementById('pf-modal-frame');
+  var dl = document.getElementById('pf-modal-dl');
+  function close() {
+    m.close();
+  }
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[data-pdf]');
-    if (!a || phone) return;
+    if (!a || window.matchMedia('(max-width: 760px)').matches) return;
     e.preventDefault();
     document.getElementById('pf-modal-title').textContent = a.dataset.title || '';
-    document.getElementById('pf-modal-dl').href = a.dataset.pdf;
+    if (dl && a.dataset.pdf) {
+      dl.href = a.dataset.pdf;
+    }
     f.src = a.dataset.pdf + '#toolbar=0&navpanes=0';
     m.showModal();
   });
   document.getElementById('pf-modal-close').onclick = close;
-  m.addEventListener('click', function (e) { if (e.target === m) close(); });
-  m.addEventListener('close', function () { f.src = 'about:blank'; });
+  m.addEventListener('click', function (e) {
+    if (e.target === m) close();
+  });
+  m.addEventListener('close', function () {
+    f.src = 'about:blank';
+  });
 })();
 </script>
 <script>
