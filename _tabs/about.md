@@ -263,7 +263,7 @@ a:has(.pf-btn):hover,
 </style>
 <div class="pf-page" markdown="1">
 <div class="pf-name">Hello, I'm Shibasis</div>
-<p class="pf-lead">Penetration testing student with hands-on Hack The Box (HTB) and CTF experience. Developing a custom Command & Control (C2) framework with custom agent. Online as 0xdimitri</p>
+<p class="pf-lead">Aspiring penetration tester, with hands-on Hack The Box (HTB) and CTF experience. Developing a custom Command & Control (C2) framework with custom agent. Online as 0xdimitri</p>
 
 <div>
   <a href="https://github.com/0xdimitri"  ><span class="pf-btn primary"><i class="fab fa-github"></i> GitHub</span></a>
@@ -283,9 +283,9 @@ a:has(.pf-btn):hover,
 
 ## <b>Hello, friend.</b>
 
-Yeah, I'm talking to you again, even though we both know you're just a process running in the back of my head. 
+Yeah, I'm talking to you again. We both know you're just a process running in the back of my head, but somehow that makes this easier.
 
-I know, another portfolio. Another clean UI, a few carefully curated links, and a polite little pitch about passion and synergy. Everyone loves a clean "About Me" page. A bold title, three bullet points, a polite little lie about passion and synergy. They package themselves like SaaS products and pray nobody reads the source code. You already know the default script, and frankly, it's exhausting. 
+I don't break things because I'm passionate. I break them because most systems only look solid until someone actually tries the source, and I'd rather be the one who checks before someone worse does. Most of what's on this page is just evidence of that.
 
 
 <!-- 
@@ -294,11 +294,7 @@ I know, another portfolio. Another clean UI, a few carefully curated links, and 
   -->
 
 
-
-Here's what actually runs under the hood: I build things, I break them to see where they leak, and I fix the parts everyone else ignored because it wasn't in the spec. I don't care about vanity metrics or loud rooms. I care about clean architecture, quiet execution, and systems that don't collapse the second someone looks at them wrong. I am learning, breaking stuff, one stuff at a time.
-
-Every system has a boot sequence. You don't get to the clean execution without seeing the early crashes, the rewrites, and the incremental patches. Here's the trace log up to now.
-
+Every system has a boot sequence. You don't get to the clean execution without the early crashes, the rewrites, the patches nobody saw. This is the trace log (my story). Here's what ran before you got here.
 
 ### <b>Trace log</b>
 
@@ -316,7 +312,7 @@ Every system has a boot sequence. You don't get to the clean execution without s
   <div class="pf-sn" tabindex="0" role="button" aria-expanded="false">
   <div class="pf-tl-date">2025 <span class="pf-tl-toggle">+</span></div>
     <div class="pf-tl-title">College</div>
-    <p>"My college discipline is Mechanical Engineering cause I'm stupid, I thought I would manage, so I chose a better college with a major I won't be following (it's common in India). I should have gone with the CS majors I was getting in some lower-tier NITs. Keeping all that aside, it was 1st yr, I was not really exploring; I pretty much knew what I wanted to do. I searched and found NetworkChuck and The Cyber Mentor, Heath had almost everything a beginner needs for Active Directory on his channel. (goldmine)</p>
+    <p>My college discipline is Mechanical Engineering cause I'm stupid, I thought I would manage, so I chose a better college with a major I won't be following (it's common in India). I should have gone with the CS majors I was getting in some lower-tier NITs. Keeping all that aside, it was 1st yr, I was not really exploring; I pretty much knew what I wanted to do. I searched and found NetworkChuck and The Cyber Mentor, Heath had almost everything a beginner needs for Active Directory on his channel. (goldmine)</p>
   </div>
   <div class="pf-sn" tabindex="0" role="button" aria-expanded="false">
   <div class="pf-tl-date"> 2025 <span class="pf-tl-toggle">+</span></div>
@@ -346,7 +342,7 @@ Every system has a boot sequence. You don't get to the clean execution without s
       <div class="pf-proj-top">
   <div class="pf-proj-title">Netcat</div>
   <div class="pf-proj-right">
-    <span class="pf-status shipped"><span class="dot"></span>Shipped</span>
+    <span class="pf-status shipped"><span class="dot"></span>Personal Project</span>
     <a class="pf-proj-ext" href="https://github.com/0xdimitri/netcat"><i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></a>
   </div>
 </div>
