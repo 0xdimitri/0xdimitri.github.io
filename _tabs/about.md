@@ -509,8 +509,8 @@ Every system has a boot sequence. You don't get to the clean execution without t
   </a>
 {% endfor %}
   <a class="pf-card" href="{{ '/blog/' | relative_url }}">
-    <div class="pf-title">All writeups <i class="fas fa-arrow-right"></i></div>
-    <div class="pf-meta">HTB machines and CTF solutions</div>
+    <div class="pf-title">All Blogs <i class="fas fa-arrow-right"></i></div>
+    <div class="pf-meta">Writeups, tools, and whatever broke along the way.</div>
   </a>
 </div>
 
