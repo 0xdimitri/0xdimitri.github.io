@@ -12,7 +12,7 @@ Let's start.
 
 ## Enumeration
 ### nmap
-We start wth a nmap scan as always
+We start with a nmap scan as always
 ```terminal
 └─$ nmap 10.129.55.79
                 
