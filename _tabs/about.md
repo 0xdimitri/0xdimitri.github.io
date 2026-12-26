@@ -458,8 +458,8 @@ Every system has a boot sequence. You don't get to the clean execution without t
     <a href="https://coursera.org/verify/professional-cert/DSTBWDZKOBSS"  ><span class="pf-chip ver">verify<i class="fa-solid fa-arrow-right fa-rotate-by" style="--fa-rotate-angle: -45deg;"></i></span></a>
   </div>
   <div class="pf-card">
-     <div class="pf-title">Burp Suite Certified Practitioner (BSCP)</div>
-    <span class="pf-chip">PortSwigger</span>
+     <div class="pf-title">HTB Certified Penetration Testing Specialist (CPTS)</div>
+    <span class="pf-chip">Hack The Box</span>
     <span class="pf-chip">Certification</span>
      <span class="pf-status inprog"><span class="dot"></span>In progress</span>
   </div>
@@ -502,7 +502,7 @@ Every system has a boot sequence. You don't get to the clean execution without t
 ## <b>Latest writeups</b>
 
 <div class="pf-grid">
-{% for post in site.posts limit: 3 %}
+{% for post in site.posts limit: 2 %}
   <a class="pf-card" href="{{ post.url | relative_url }}">
     <div class="pf-title">{{ post.title }}</div>
     <div class="pf-meta">{{ post.date | date: "%b %-d, %Y" }}{% if post.categories.size > 0 %} · {{ post.categories | join: ' / ' }}{% endif %}</div>
